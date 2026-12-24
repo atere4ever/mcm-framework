@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://mcm-framework-frontend.vercel.app/",
+      "permanent": false
+    }
+  ]
+}

@@ -1,3 +1,8 @@
+> **This is the first prototype, kept for reference.** The current app is at
+> https://mcm-framework-frontend.vercel.app/ and this site now redirects there.
+> Current code: [app](https://github.com/atere4ever/mcm-framework-frontend) and
+> [server](https://github.com/atere4ever/mcm-framework-api).
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
